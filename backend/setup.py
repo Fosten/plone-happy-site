@@ -60,7 +60,7 @@ setup(
         "collective.volto.otp",
         "collective.listmonk",
         "eea.banner",
-        "rss_provider",
+        "rss_provider==1.1.0",
         "kitconcept.seo",
         "pas.plugins.oidc==2.0.0",
         "pas.plugins.keycloakgroups==1.0.0b1",

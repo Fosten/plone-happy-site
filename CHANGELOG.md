@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Pin volto-rss-provider to 2.0.0 and rss_provider to 1.1.0 [fosten]
 - Fix Plone namespace package handling [fosten]
 - Unpin plone.autoinclude [fosten]
 - Bump node from 24 to 26 [fosten]

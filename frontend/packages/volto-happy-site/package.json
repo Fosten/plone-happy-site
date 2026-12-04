@@ -43,7 +43,7 @@
     "@eeacms/volto-matomo": "*",
     "@kitconcept/volto-slider-block": "*",
     "@plone/volto-form-block": "1.0.0-alpha.0",
-    "@plone-collective/volto-rss-provider": "*",
+    "@plone-collective/volto-rss-provider": "2.0.0",
     "querystring-es3": "*",
     "@plone-collective/volto-authomatic": "3.0.0-alpha.1"
   },

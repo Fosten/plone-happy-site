@@ -1470,8 +1470,8 @@ importers:
         specifier: 3.0.0-alpha.1
         version: 3.0.0-alpha.1(@plone/components@4.2.3(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(@plone/registry@core+packages+registry)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.28)(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))
       '@plone-collective/volto-rss-provider':
-        specifier: '*'
-        version: 1.0.1(@plone/volto@core+packages+volto)
+        specifier: 2.0.0
+        version: 2.0.0(express@4.22.1)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@plone/volto-form-block':
         specifier: 1.0.0-alpha.0
         version: 1.0.0-alpha.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
@@ -3691,10 +3691,12 @@ packages:
       react-intl: '*'
       semantic-ui-react: '*'
 
-  '@plone-collective/volto-rss-provider@1.0.1':
-    resolution: {integrity: sha512-ioqjR6eyYoaG9GQwoBBPkmIRy/oW/EIOxvxWCV9WjatwP+gublhPjwxkuoKATcbslVafdXYrK7MAjDY4v/+Tvw==}
+  '@plone-collective/volto-rss-provider@2.0.0':
+    resolution: {integrity: sha512-zP/l7xrHP4+82BlAYJQodG7QzV7kFUAqvslZD4ctuFalTlXaK+hB9A3wIZ6N8SZaYGznI2ka68htrhaA9g3GRw==}
     peerDependencies:
-      '@plone/volto': ^17.0.0
+      express: ^4.0.0
+      react: ^18.2.0
+      react-dom: ^18.2.0
 
   '@plone/components@4.2.3':
     resolution: {integrity: sha512-tFtii1UvEvZhQc4p26BY2cqK8sVqU5TmvOphphiCnLK2Qedl04TwYAvcZpD+Ij1O7vBNxuVFy3tcvTlrpDLKxw==}
@@ -14242,10 +14244,15 @@ snapshots:
       react-intl: 3.12.1(@types/react@18.3.28)(react@18.2.0)
       semantic-ui-react: 2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
 
-  '@plone-collective/volto-rss-provider@1.0.1(@plone/volto@core+packages+volto)':
+  '@plone-collective/volto-rss-provider@2.0.0(express@4.22.1)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
-      '@plone/volto': link:core/packages/volto
+      express: 4.22.1
+      react: 18.2.0
+      react-dom: 18.2.0(react@18.2.0)
       rss: 1.2.2
+      superagent: 10.3.0
+    transitivePeerDependencies:
+      - supports-color
 
   '@plone/components@4.2.3(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
