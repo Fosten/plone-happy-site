@@ -3,3 +3,7 @@ packages:
   - 'core/packages/*'
   - 'packages/*'
   - 'packages/*/packages/*'
+configDependencies:
+  '@plone/pnpm-plugin-volto': ^19.9.0
+minimumReleaseAgeExclude:
+  - '@plone/pnpm-plugin-volto'
